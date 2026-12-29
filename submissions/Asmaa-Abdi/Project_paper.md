@@ -1,4 +1,5 @@
 # Mental Health Intent Classification Using TF-IDF, Word2Vec, and Classical Machine Learning
+**GitHub Repository:** [mental-health-intent-chatbot](https://github.com/Asmaa-Abdi/mental-health-intent-chatbot)
 
 ## 1. Problem Statement and Motivation
 
@@ -11,7 +12,7 @@ Who this project serves and why it matters:
 * **NLP learners and practitioners** comparing sparse lexical representations (such as TF-IDF with n-grams) against dense word embeddings (such as averaged Word2Vec vectors) on short, emotion-laden messages.
 
 ---
-**GitHub Repository:** [mental-health-intent-chatbot](https://github.com/Asmaa-Abdi/mental-health-intent-chatbot)
+
 
 ## 2. Dataset and Preprocessing
 
